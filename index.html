@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Simple Site — Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">MySite</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero-wrap">
+    <img src="images/hero.svg" alt="Abstract hero image" class="hero">
+  </div>
+
+  <main class="container">
+    <h1>Welcome to MySite</h1>
+    <p>This is a simple, clean page layout demonstrating a persistent header and footer you can reuse across pages.</p>
+
+    <section>
+      <h2>Clear header & footer</h2>
+      <p>The header contains branding and the primary navigation. The footer provides copyright and optional links. Use the CSS file (<code>styles.css</code>) to adapt colors, spacing and responsiveness.</p>
+    </section>
+
+    <section id="apps">
+      <h2>Apps</h2>
+      <p>Open one of the small demo apps below:</p>
+
+      <div class="apps-grid">
+        <a class="app-card" href="calculator.html" aria-label="Open Calculator app">
+          <div class="app-icon">🔢</div>
+          <h3>Calculator</h3>
+          <p>Small arithmetic demo.</p>
+        </a>
+
+        <a class="app-card" href="weather.html" aria-label="Open Weather app">
+          <div class="app-icon">☁️</div>
+          <h3>Weather</h3>
+          <p>Simple weather lookup demo.</p>
+        </a>
+
+        <a class="app-card" href="notes.html" aria-label="Open Notes app">
+          <div class="app-icon">📝</div>
+          <h3>Notes</h3>
+          <p>Quick note-taking demo.</p>
+        </a>
+        
+        <!-- External/social apps -->
+        <a class="app-card" href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Open Facebook">
+          <div class="app-icon">📘</div>
+          <h3>Facebook</h3>
+          <p>Open Facebook in a new tab.</p>
+        </a>
+
+        <a class="app-card" href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Open Instagram">
+          <div class="app-icon">📸</div>
+          <h3>Instagram</h3>
+          <p>Open Instagram in a new tab.</p>
+        </a>
+
+        <a class="app-card" href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Open Twitter">
+          <div class="app-icon">🐦</div>
+          <h3>Twitter</h3>
+          <p>Open Twitter in a new tab.</p>
+        </a>
+
+        <a class="app-card" href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="Open LinkedIn">
+          <div class="app-icon">💼</div>
+          <h3>LinkedIn</h3>
+          <p>Open LinkedIn in a new tab.</p>
+        </a>
+
+        <a class="app-card" href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" aria-label="Open YouTube">
+          <div class="app-icon">▶️</div>
+          <h3>YouTube</h3>
+          <p>Open YouTube in a new tab.</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 MySite. <a href="#">Privacy</a> • <a href="#">Terms</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

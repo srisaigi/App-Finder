@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Weather — MySite</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">MySite</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Weather</h1>
+    <p>This is a placeholder weather demo. Enter a city name to see a mock response.</p>
+
+    <div style="max-width:420px;margin:0 auto;">
+      <input id="city" placeholder="City name" style="width:100%;padding:.6rem;border-radius:6px;border:1px solid #d6d6db">
+      <button style="margin-top:.5rem;" onclick="showMock()">Check</button>
+      <p id="out" style="margin-top:.75rem;color:var(--muted)"></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 MySite. <a href="#">Privacy</a> • <a href="#">Terms</a></p>
+    </div>
+  </footer>
+
+  <script>
+    function showMock(){
+      const city = document.getElementById('city').value || 'your location';
+      document.getElementById('out').textContent = `Mock weather for ${city}: 21°C, Partly cloudy.`;
+    }
+  </script>
+</body>
+</html>

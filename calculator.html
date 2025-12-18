@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Calculator — MySite</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">MySite</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Calculator</h1>
+    <p>Try a simple arithmetic demo:</p>
+
+    <div style="max-width:360px;margin:0 auto;">
+      <input id="a" type="number" placeholder="Number A" style="width:48%;padding:.5rem;margin:.25rem;"> 
+      <input id="b" type="number" placeholder="Number B" style="width:48%;padding:.5rem;margin:.25rem;">
+      <div style="display:flex;gap:.5rem;margin-top:.5rem;">
+        <button onclick="operate('+')">+</button>
+        <button onclick="operate('-')">-</button>
+        <button onclick="operate('*')">×</button>
+        <button onclick="operate('/')">÷</button>
+      </div>
+      <p id="result" style="margin-top:.75rem;color:var(--muted)"></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 MySite. <a href="#">Privacy</a> • <a href="#">Terms</a></p>
+    </div>
+  </footer>
+
+  <script>
+    function operate(op){
+      const a = parseFloat(document.getElementById('a').value) || 0;
+      const b = parseFloat(document.getElementById('b').value) || 0;
+      let r = '';
+      if(op=='+') r = a + b;
+      if(op=='-') r = a - b;
+      if(op=='*') r = a * b;
+      if(op=='/') r = b === 0 ? 'Division by zero' : a / b;
+      document.getElementById('result').textContent = 'Result: ' + r;
+    }
+  </script>
+</body>
+</html>
